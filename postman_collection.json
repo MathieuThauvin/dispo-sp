@@ -1,0 +1,19 @@
+{
+  "info": {
+    "name": "SaaS Pompiers",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Obtenir token",
+      "request": {
+        "method": "POST",
+        "url": "{{base_url}}/api/token/",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"Admin!2345\"\n}"
+        }
+      }
+    }
+  ]
+}
