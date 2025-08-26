@@ -1,0 +1,16 @@
+django>=5.0,<6
+psycopg2-binary
+ djangorestframework
+djangorestframework-simplejwt
+django-htmx
+drf-spectacular
+celery
+redis
+openpyxl
+weasyprint
+django-cors-headers
+django-axes
+pytest
+pytest-django
+ruff
+djlint

@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["tests.py", "test_*.py"]
+pythonpath = ["backend"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.djlint]
+profile = "django"
